@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sirius Hotels — зимние каникулы</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+
+    <div class="wrapper">
+        <!-- Основной контейнер слайдера -->
+        <div class="top-banner">
+            <img src="images/sirius-header.jpg" alt="Sirius Hotels" class="header-image">
+        </div>
+        <main class="slider-container">
+            <!-- Слоган (не меняется) -->
+            <div class="slogan">
+                Sirius Hotels — созвездие комфортного отдыха и инноваций!<br>
+                Успейте забронировать зимние каникулы в Сириусе!
+            </div>
+
+            <!-- Слайдер -->
+            <div class="slider-wrapper">
+                <!-- Левая часть: текстовый блок -->
+                <div class="text-block">
+                    <!-- Данные отеля ALPHA -->
+                    <div class="hotel-data active" data-hotel="alpha">
+                        <div class="data-grid">
+                            <div class="data-item">
+                                <div class="data-label">ОТЕЛЬ</div>
+                                <div class="data-value">ALPHA SIRIUS</div>
+                            </div>
+                            <div class="data-item">
+                                <div class="data-label">АДРЕС</div>
+                                <div class="data-value">пгт. Сириус,<br>Морской бульвар, 1</div>
+                            </div>
+                            <div class="data-item">
+                                <div class="data-label">КЛАСС</div>
+                                <div class="data-value">
+                                    <span class="stars">★★★★</span> (4 звезды)
+                                </div>
+                            </div>
+                            <div class="data-item">
+                                <div class="data-label">УДОБСТВА</div>
+                                <div class="data-value">
+                                    <div class="amenities-grid">
+                                        <div class="amenity"><i class="fas fa-check"></i> Ресторан "Босфор"</div>
+                                        <div class="amenity"><i class="fas fa-check"></i> Детская комната</div>
+                                        <div class="amenity"><i class="fas fa-check"></i> Тренажерный зал</div>
+                                        <div class="amenity"><i class="fas fa-check"></i> Спа-зона</div>
+                                        <div class="amenity"><i class="fas fa-check"></i> Бассейн</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Данные отеля OMEGA -->
+                    <div class="hotel-data" data-hotel="omega">
+                        <div class="data-grid">
+                            <div class="data-item">
+                                <div class="data-label">ОТЕЛЬ</div>
+                                <div class="data-value">OMEGA SIRIUS</div>
+                            </div>
+                            <div class="data-item">
+                                <div class="data-label">АДРЕС</div>
+                                <div class="data-value">пгт. Сириус,<br>Олимпийский пр-кт, 3</div>
+                            </div>
+                            <div class="data-item">
+                                <div class="data-label">КЛАСС</div>
+                                <div class="data-value">
+                                    <span class="stars">★★★★</span> (4 звезды)
+                                </div>
+                            </div>
+                            <div class="data-item">
+                                <div class="data-label">УДОБСТВА</div>
+                                <div class="data-value">
+                                    <div class="amenities-grid">
+                                        <div class="amenity"><i class="fas fa-check"></i> Ресторан "Атлас"</div>
+                                        <div class="amenity"><i class="fas fa-check"></i> Тренажерный зал</div>
+                                        <div class="amenity"><i class="fas fa-check"></i> Спа-зона</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Данные отеля DELTA -->
+                    <div class="hotel-data" data-hotel="delta">
+                        <div class="data-grid">
+                            <div class="data-item">
+                                <div class="data-label">ОТЕЛЬ</div>
+                                <div class="data-value">DELTA SIRIUS</div>
+                            </div>
+                            <div class="data-item">
+                                <div class="data-label">АДРЕС</div>
+                                <div class="data-value">пгт. Сириус,<br>Триумфальный пр-д, 1</div>
+                            </div>
+                            <div class="data-item">
+                                <div class="data-label">КЛАСС</div>
+                                <div class="data-value">
+                                    <span class="stars">★★★</span> (3 звезды)
+                                </div>
+                            </div>
+                            <div class="data-item">
+                                <div class="data-label">УДОБСТВА</div>
+                                <div class="data-value">
+                                    <div class="amenities-grid">
+                                        <div class="amenity"><i class="fas fa-check"></i> Ресторан "Олимп"</div>
+                                        <div class="amenity"><i class="fas fa-check"></i> Тренажерный зал</div>
+                                        <div class="amenity"><i class="fas fa-check"></i> Детская комната</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Правая часть: фото и управление -->
+                <div class="image-block">
+                    <!-- Панель с названиями отелей (над фото) -->
+                    <div class="hotel-tabs">
+                        <div class="hotel-tab active" data-hotel="alpha">ALPHA SIRIUS</div>
+                        <div class="hotel-tab" data-hotel="omega">OMEGA SIRIUS</div>
+                        <div class="hotel-tab" data-hotel="delta">DELTA SIRIUS</div>
+                    </div>
+
+                    <div class="image-container">
+                        <img src="images/alpha-sirius.jpg" 
+                             alt="Отель ALPHA SIRIUS" 
+                             class="hotel-photo active" 
+                             data-hotel="alpha">
+                        
+                        <img src="images/omega-sirius.jpg" 
+                             alt="Отель OMEGA SIRIUS" 
+                             class="hotel-photo" 
+                             data-hotel="omega">
+                        
+                        <img src="images/delta-sirius.jpg" 
+                             alt="Отель DELTA SIRIUS" 
+                             class="hotel-photo" 
+                             data-hotel="delta">
+                    </div>
+
+                    <!-- Управление: стрелки и точки -->
+                    <div class="slider-controls">
+                        <button class="control-btn prev-btn">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        
+                        <div class="dots">
+                            <span class="dot active" data-index="0"></span>
+                            <span class="dot" data-index="1"></span>
+                            <span class="dot" data-index="2"></span>
+                        </div>
+                        
+                        <button class="control-btn next-btn">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
